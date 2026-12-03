@@ -26,11 +26,10 @@ Git | GitHub | VS Code | XAMPP | Linux
 
 ## 📂 Projects
 
-- [Portfolio Website](#) – Personal portfolio to showcase projects and skills.  
-- [Mini E-Commerce](#) – Simple online shop with PHP & MySQL backend.  
-- [GitHub Profile Automation](#) – Automate stats and README updates.  
-
-
+- [Unity Care Clinic V2](https://github.com/Ot4man/Unity-Care-Clinic-V2-) – PHP back-office for clinic workflows, with role-based access, appointment scheduling, and prescription management.
+- [E-Banking REST API](https://github.com/Ot4man/API-REST-E-Banking) – Laravel API with JWT authentication, account management, and financial operations.
+- [TifawinSouk E-Commerce](https://github.com/Ot4man/TifawinSouk-E-com) – Laravel app for product and category management with a public storefront.
+- [Drop of Hope](https://github.com/Ot4man/Drop-of-Hope) – Platform connecting blood donors with blood banks and medical facilities.
 
 ---
 
