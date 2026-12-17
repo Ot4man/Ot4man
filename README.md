@@ -3,30 +3,19 @@
 
 <img src="./assets/identity.gif" width="100%" alt="Otman Mellouki — junior full-stack developer, ServiceNow CSA and applied AI enthusiast. Open to work." />
 
-<a href="https://portfolio.melloukiotmane.workers.dev/"><b>01 / PORTFOLIO</b></a> &nbsp; · &nbsp;
-<a href="https://linkedin.com/in/mellouki-otman-93bb4b223"><b>02 / LINKEDIN</b></a> &nbsp; · &nbsp;
-<a href="mailto:melloukiotmane2@gmail.com"><b>03 / CONTACT</b></a> &nbsp; · &nbsp;
-<a href="https://github.com/Ot4man?tab=repositories"><b>04 / CODE</b></a>
+<a href="https://portfolio.melloukiotmane.workers.dev/"><img src="./assets/nav-portfolio.svg" width="24%" alt="PORTFOLIO" /></a>
+<a href="https://linkedin.com/in/mellouki-otman-93bb4b223"><img src="./assets/nav-linkedin.svg" width="24%" alt="LINKEDIN" /></a>
+<a href="mailto:melloukiotmane2@gmail.com"><img src="./assets/nav-contact.svg" width="24%" alt="CONTACT" /></a>
+<a href="https://github.com/Ot4man?tab=repositories"><img src="./assets/nav-code.svg" width="24%" alt="CODE" /></a>
 
-**Junior Full-Stack Developer · ServiceNow CSA · Applied AI**
-
-`UM6P — YouCode / Java & Angular / Morocco`  
-**Available for junior roles and PFE internships.**
-
+<img src="./assets/status-panel.svg" width="100%" alt="Junior Full-Stack Developer · ServiceNow CSA · Applied AI. UM6P — YouCode, Morocco. Available for junior roles and PFE internships." />
 </div>
 
 ## 01 / The idea behind the code
 
 I turn business problems into software: secure APIs, maintainable applications and workflows that reduce manual work. I'm a second-year full-stack student at UM6P — YouCode, exploring the intersection of Java engineering, ServiceNow and AI.
 
-```text
-O4_SYSTEM
-├── ENGINEERING     → Java · Spring Boot · Angular
-├── AUTOMATION      → ServiceNow · ITSM · Enterprise workflows
-└── INTELLIGENCE    → Applied AI · Now Assist · Agentic AI
-
-PRINCIPLE: Build it. Secure it. Test it. Explain it.
-```
+<img src="./assets/system-dna.svg" width="100%" alt="Engineering: Java, Spring Boot, Angular. Automation: ServiceNow, ITSM, enterprise workflows. Intelligence: Applied AI, Now Assist, Agentic AI. Principle: Build it. Secure it. Test it. Explain it." />
 
 ## 02 / Project universe
 
@@ -129,16 +118,9 @@ PRINCIPLE: Build it. Secure it. Test it. Explain it.
 
 <div align="center">
 
-```text
-O4 OS / REMOTE ACCESS
-> whoami
-> projects
-> stack
-> hire
-```
+<a href="https://ot4man.github.io/Ot4man/"><img src="./assets/remote-access.svg" width="100%" alt="Enter the interactive O4 terminal: whoami, projects, stack, hire." /></a>
 
-[**ENTER THE INTERACTIVE TERMINAL →**](https://ot4man.github.io/Ot4man/)
-
+[Open terminal in your browser →](https://ot4man.github.io/Ot4man/)
 </div>
 
 ## 08 / End of transmission
