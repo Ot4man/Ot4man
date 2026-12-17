@@ -1,177 +1,165 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:0B3D2E,70:238636,100:3FB950&height=220&section=header&text=Otman%20Mellouki&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Junior%20Full-Stack%20Developer%20%E2%80%94%20Java%20%2F%20Spring%20Boot%20%26%20Angular%20%7C%20ServiceNow%20CSA&descAlignY=58&descSize=16" width="100%" alt="Otman Mellouki — Junior Full-Stack Developer, Java / Spring Boot and Angular, ServiceNow CSA" />
-
+<!-- O4 / Personal developer interface. Local visual assets live in assets/. -->
 <div align="center">
 
-<a href="https://github.com/Ot4man"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=900&color=3FB950&center=true&vCenter=true&width=760&lines=Java+%7C+Spring+Boot+%7C+Angular;Securing+APIs+with+Spring+Security+%26+JWT;ServiceNow+Developer+%E2%80%94+CSA+Certified;Building+SMARTITSM%3A+AI-powered+ITSM;Open+to+junior+roles+%26+PFE+opportunities" alt="Java, Spring Boot, Angular — Spring Security and JWT — ServiceNow CSA — building SMARTITSM" /></a>
+<img src="./assets/identity.gif" width="100%" alt="Otman Mellouki — junior full-stack developer, ServiceNow CSA and applied AI enthusiast. Open to work." />
 
-**Two tracks, one goal: build real, secure, useful software.**
+<a href="https://portfolio.melloukiotmane.workers.dev/"><b>01 / PORTFOLIO</b></a> &nbsp; · &nbsp;
+<a href="https://linkedin.com/in/mellouki-otman-93bb4b223"><b>02 / LINKEDIN</b></a> &nbsp; · &nbsp;
+<a href="mailto:melloukiotmane2@gmail.com"><b>03 / CONTACT</b></a> &nbsp; · &nbsp;
+<a href="https://github.com/Ot4man?tab=repositories"><b>04 / CODE</b></a>
 
-<img src="https://komarev.com/ghpvc/?username=Ot4man&label=Profile%20views&color=238636&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/badge/Morocco-Youssoufia-238636?style=flat&logo=googlemaps&logoColor=white" alt="Morocco, Youssoufia" />
-<img src="https://img.shields.io/badge/Open%20to-Junior%20role%20%7C%20PFE-3FB950?style=flat" alt="Open to a junior role or PFE" />
+**Junior Full-Stack Developer · ServiceNow CSA · Applied AI**
 
-<p>
-  <a href="https://portfolio.melloukiotmane.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/mellouki-otman-93bb4b223"><img src="https://img.shields.io/badge/LinkedIn-Connect-2EA043?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:melloukiotmane2@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1A7F37?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+`UM6P — YouCode / Java & Angular / Morocco`  
+**Available for junior roles and PFE internships.**
 
 </div>
 
----
+## 01 / The idea behind the code
 
-## 🧑‍💻 `whoami`
+I turn business problems into software: secure APIs, maintainable applications and workflows that reduce manual work. I'm a second-year full-stack student at UM6P — YouCode, exploring the intersection of Java engineering, ServiceNow and AI.
 
-```java
-public class Otman extends Developer {
+```text
+O4_SYSTEM
+├── ENGINEERING     → Java · Spring Boot · Angular
+├── AUTOMATION      → ServiceNow · ITSM · Enterprise workflows
+└── INTELLIGENCE    → Applied AI · Now Assist · Agentic AI
 
-    String school     = "UM6P – YouCode, Youssoufia · 2nd year";
-    String focus      = "Full-Stack Development — Java / Angular";
-    String[] tracks   = { "Java / Spring Boot", "ServiceNow" };
-    String now        = "EventPro: JWT · RBAC · Anti-IDOR · AWS";
-    String pfe        = "SMARTITSM — AI-powered ITSM platform";
-    String languages  = "Darija · French B1→B2 · English · Arabic";
-    boolean openToWork = true;
-
-    String principle() {
-        return "Not done until it is tested, documented and explainable.";
-    }
-}
+PRINCIPLE: Build it. Secure it. Test it. Explain it.
 ```
 
-- 🎓 **2nd-year Full-Stack student at UM6P – YouCode**, Java / Angular specialisation
-- ☕ Building secure **Spring Boot APIs** with Spring Security, JWT, RBAC and anti-IDOR checks
-- ⚙️ **ServiceNow CSA** with ITSM, CMDB / CSDM, Flow Designer and App Engine Studio experience
-- 🧠 Designing **SMARTITSM**, an AI-powered ITSM platform for my PFE
-- 🤝 Looking for a **junior Java / full-stack or ServiceNow role, or a PFE** — Morocco, remote, hybrid or on-site
+## 02 / Project universe
 
----
+> Different problems. One engineering mindset.
 
-## 🗺️ My two tracks
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Ot4man/Eventpro_Api"><img src="./assets/eventpro.png" alt="EventPro — secure event-ticketing API, Java, JWT, RBAC and PostgreSQL" width="100%" /></a>
+<p>Event-ticketing backend with Spring Security, role-based access and ownership checks. AWS deployment in progress.</p>
+<a href="https://github.com/Ot4man/Eventpro_Api">Explore source →</a>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/smartitsm.png" alt="SMARTITSM — AI-assisted ITSM platform in design" width="100%" />
+<p>PFE concept combining incident management, SLA tracking, knowledge management and ML-assisted ticket classification.</p>
+<code>DESIGN PHASE</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Ot4man/atlas-group-itsm"><img src="./assets/atlas.png" alt="Atlas Group — ServiceNow ITSM and CMDB implementation" width="100%" /></a>
+<p>Enterprise ITSM implementation for a fictional Moroccan company with 1,000 employees.</p>
+<a href="https://github.com/Ot4man/atlas-group-itsm">Explore source →</a>
+</td>
+<td valign="top">
+<a href="https://github.com/Ot4man/Plateforme-de-covoiturage-multi--tapes"><img src="./assets/covoiturage.png" alt="Covoiturage — multi-stage carpooling API" width="100%" /></a>
+<p>Multi-stage carpooling API with transactional business rules and relational data persistence.</p>
+<a href="https://github.com/Ot4man/Plateforme-de-covoiturage-multi--tapes">Explore source →</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="./assets/ekoome.png" alt="Ekoome — business workflow automation" width="100%" />
+<p>Workflow platform focused on organizing and automating business processes using a Java backend.</p>
+<code>WORKFLOW ENGINEERING</code>
+</td>
+<td valign="top">
+<img src="./assets/palace.png" alt="Palace Review — collaborative internship project" width="100%" />
+<p>Team product developed during my Palace Agency internship with Laravel, React, Agile and Jira.</p>
+<code>TEAM EXPERIENCE</code>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Open the project archive / 6 more experiments</b></summary>
+
+| Project | Problem space |
+| :--- | :--- |
+| [Workspace Staff Manager](https://github.com/Ot4man/Workspace-Staff-Manager) | Drag-and-drop office planning with role-based zone restrictions |
+| Appointment.io | ServiceNow patient booking and approval workflows |
+| [E-Banking REST API](https://github.com/Ot4man/API-REST-E-Banking) | Laravel banking API with JWT and account business rules |
+| [Unity Care Clinic V2](https://github.com/Ot4man/Unity-Care-Clinic-V2-) | PHP OOP clinic management |
+| [TifawinSouk](https://github.com/Ot4man/TifawinSouk-E-com) | E-commerce storefront and back office |
+| [Drop of Hope](https://github.com/Ot4man/Drop-of-Hope) | Blood-donor matching and emergency requests |
+
+</details>
+
+## 03 / Inside my engineering stack
 
 ```mermaid
 flowchart LR
-    A["Otman Mellouki"] --> B["☕ Java / Full-Stack"]
-    A --> C["⚙️ ServiceNow"]
-    B --> B1["Spring Boot APIs"]
-    B --> B2["Spring Security · JWT"]
-    B --> B3["Angular front ends"]
-    C --> C1["ITSM workflows"]
-    C --> C2["CMDB · CSDM"]
-    C --> C3["Flow Designer · App Engine"]
-    B1 --> D["🚀 Secure, useful software"]
-    C1 --> D
+    UI[Angular / React] --> API[Spring Boot / REST]
+    API --> SEC[Spring Security / JWT / RBAC]
+    SEC --> DOMAIN[Domain logic / Services]
+    DOMAIN --> DATA[JPA / PostgreSQL]
+    DOMAIN -.-> QA[JUnit / Mockito]
+    DATA -.-> INFRA[Docker / AWS]
+    classDef core fill:#16182b,stroke:#75f5ed,color:#f4f2ff
+    classDef accent fill:#20182e,stroke:#a78bfa,color:#f4f2ff
+    class UI,API,SEC,DOMAIN,DATA core
+    class QA,INFRA accent
 ```
 
-| Track | What I bring |
-| --- | --- |
-| ☕ **Java / Full-Stack** | REST APIs, Spring Security, JPA / Hibernate, PostgreSQL, Angular, JUnit / Mockito, Docker |
-| ⚙️ **ServiceNow** | CSA certified, ITSM, CMDB / CSDM, Flow Designer, App Engine Studio, Now Assist |
+*Representative architecture for my Java stack, not a diagram of one specific deployed application.*
 
----
+| Module | Technologies |
+| :--- | :--- |
+| `CORE` | Java 17/21 · Spring Boot 3 · Spring Data JPA · Hibernate · Laravel · REST |
+| `INTERFACE` | Angular · TypeScript · React · JavaScript · Tailwind CSS · HTML · CSS |
+| `SECURITY` | Spring Security 6 · JWT · RBAC · ownership checks · anti-IDOR |
+| `PERSISTENCE` | PostgreSQL · MySQL |
+| `DELIVERY` | Docker · AWS EC2/RDS · Git · Maven · CI/CD · Linux |
+| `QUALITY` | JUnit 5 · Mockito · JaCoCo · SonarQube · SOLID · DTOs · MapStruct · Swagger/OpenAPI · Postman |
+| `ENTERPRISE` | ServiceNow · ITSM · CMDB/CSDM · Flow Designer · App Engine Studio |
+| `INTELLIGENCE` | Now Assist · Agentic AI · data analytics · exploring ML-assisted classification |
 
-## 🛠️ Tech stack
+## 04 / Credentials unlocked
+
+| Credential | Status |
+| :--- | :--- |
+| **ServiceNow Certified System Administrator (CSA)** | Certified |
+| Google Data Analytics Professional Certificate | Completed |
+| Now Assist · Agentic AI | Micro-certifications |
+| CMDB · CMDB Health · App Engine Studio | Micro-certifications |
+| ServiceNow CIS — Data Foundations | Learning |
+
+## 05 / Current missions
+
+```diff
++ OPEN     Junior Java / Full-Stack / ServiceNow roles and PFE
+! BUILD    EventPro security and AWS deployment
+! DESIGN   SMARTITSM: AI-assisted service management
+! LEARN    ServiceNow CIS – Data Foundations / Spring Security
+! PRACTICE French communication for interviews and teamwork
+```
+
+## 06 / Activity signal
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,angular,ts,react,php,laravel,postgres,mysql,docker,aws,git,github,postman,linux,idea,vscode&perline=9&theme=dark" alt="Java, Spring, Angular, TypeScript, React, PHP, Laravel, PostgreSQL, MySQL, Docker, AWS, Git, GitHub, Postman, Linux, IntelliJ IDEA, VS Code" />
-
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ot4man&bg_color=080b17&color=c8c4e0&line=a78bfa&point=75f5ed&area=true&area_color=393264&hide_border=true&hide_title=true" alt="GitHub contribution activity for Ot4man" />
 </div>
 
-**Backend** · Java 17/21 · Spring Boot 3 · Spring Security 6 · JWT · Spring Data JPA · Hibernate · Laravel · REST APIs
-
-**Frontend** · Angular · TypeScript · React · Tailwind CSS · JavaScript · HTML · CSS
-
-**Data & DevOps** · PostgreSQL · MySQL · Docker · AWS EC2 / RDS · Maven · Git · CI/CD · Swagger / OpenAPI · Postman
-
-**Quality** · JUnit 5 · Mockito · JaCoCo · SonarQube · Clean Code · SOLID · DTO / MapStruct
-
-**ServiceNow** · ITSM · CMDB / CSDM · Flow Designer · App Engine Studio · Now Assist · Agentic AI
-
----
-
-## 🚀 Featured work
-
-| Project | Why it matters | Stack |
-| --- | --- | --- |
-| **[EventPro API](https://github.com/Ot4man/Eventpro_Api)** | Event-ticketing API moving from Basic Auth to **JWT, RBAC, anti-IDOR and AWS deployment** | Java 17 · Spring Boot · Spring Security · PostgreSQL |
-| **[Atlas Group ITSM](https://github.com/Ot4man/atlas-group-itsm)** | Enterprise ITSM implementation for a fictional 1,000-employee Moroccan company | ServiceNow · ITSM · CMDB · CSDM |
-| **[Covoiturage API](https://github.com/Ot4man/Plateforme-de-covoiturage-multi--tapes)** | Multi-step carpooling REST API with transactional business rules | Java · Spring Boot · JPA · PostgreSQL |
-| **[Workspace Staff Manager](https://github.com/Ot4man/Workspace-Staff-Manager)** | Drag-and-drop office planning with role-based zone restrictions | JavaScript · HTML · CSS |
-| **SMARTITSM** | PFE: ITSM platform with workflow automation, SLA, knowledge and ML-assisted classification | Java 21 · Spring Boot · React · TypeScript · Python |
-| **Palace Review** | Team product built during my Palace Agency internship, organised with Agile / Jira | Laravel · React · Tailwind CSS |
-| **Appointment.io** | Patient booking with doctor approval, cancellation and role-based access | ServiceNow · App Engine Studio |
-
 <details>
-<summary><strong>More projects</strong></summary>
+<summary>More GitHub telemetry</summary>
 
-<br/>
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[E-Banking REST API](https://github.com/Ot4man/API-REST-E-Banking)** | Banking API with JWT auth and real account business rules | Laravel |
-| **[Unity Care Clinic V2](https://github.com/Ot4man/Unity-Care-Clinic-V2-)** | Clinic back-office with Admin / Doctor / Patient roles | PHP OOP · MySQL |
-| **[TifawinSouk](https://github.com/Ot4man/TifawinSouk-E-com)** | E-commerce back-office and public storefront for a Moroccan SME | Laravel · MySQL |
-| **[Drop of Hope](https://github.com/Ot4man/Drop-of-Hope)** | Blood-donor and medical-facility matching with emergency requests | Laravel · Tailwind CSS |
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ot4man&show_icons=true&bg_color=080b17&title_color=75f5ed&icon_color=a78bfa&text_color=c8c4e0&border_color=35344d" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ot4man&layout=compact&bg_color=080b17&title_color=75f5ed&text_color=c8c4e0&border_color=35344d" alt="Repository language distribution" />
+</div>
 
 </details>
 
 ---
 
-## 🏆 Certifications
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/ServiceNow-CSA%20Certified-238636?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow CSA Certified" />
-<img src="https://img.shields.io/badge/Google-Data%20Analytics-2EA043?style=for-the-badge&logo=google&logoColor=white" alt="Google Data Analytics" />
-<img src="https://img.shields.io/badge/Now%20Assist-Micro--certified-1A7F37?style=for-the-badge&logo=servicenow&logoColor=white" alt="Now Assist micro-certified" />
-<img src="https://img.shields.io/badge/Agentic%20AI-Micro--certified-116329?style=for-the-badge&logo=servicenow&logoColor=white" alt="Agentic AI micro-certified" />
+### GOOD SOFTWARE STARTS WITH A GOOD QUESTION.
 
-</div>
+I'm open to opportunities in Morocco, remote, hybrid or on-site.
 
-- ✅ **ServiceNow Certified System Administrator (CSA)**
-- ✅ Micro-certifications: **Now Assist · Agentic AI · CMDB · CMDB Health · App Engine Studio**
-- ✅ **Google Data Analytics Professional Certificate**
-- 📚 Currently learning: **ServiceNow CIS – Data Foundations**
+[Let's talk →](mailto:melloukiotmane2@gmail.com) &nbsp; · &nbsp; [See my work →](https://portfolio.melloukiotmane.workers.dev/) &nbsp; · &nbsp; [Connect →](https://linkedin.com/in/mellouki-otman-93bb4b223)
 
----
-
-## 📊 GitHub in numbers
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ot4man&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&border_color=238636" alt="Otman's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ot4man&layout=compact&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&border_color=238636" alt="Otman's most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=Ot4man&background=0D1117&stroke=238636&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&sideNums=FFFFFF&currStreakNum=FFFFFF&dates=9E9E9E" alt="Otman's GitHub contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ot4man&bg_color=0D1117&color=C9D1D9&line=3FB950&point=238636&area_color=3FB950&title_color=3FB950&hide_border=true" width="100%" alt="Otman's GitHub activity graph" />
-
-</div>
-
-> The green graph grows the honest way: real commits, on real days, for real work.
-
----
-
-## 🔭 Right now
-
-- 🔐 **Building** EventPro security: JWT rotation, RBAC, anti-IDOR, AWS EC2 / RDS
-- 🧠 **Designing** SMARTITSM, my AI-powered ITSM PFE
-- 📖 **Learning** ServiceNow CIS – Data Foundations and deeper Spring Security
-- 🗣️ **Practising** French speaking, B1 → B2, for interviews and teamwork
-- 🎯 **Next step** a junior role or PFE where I can contribute, learn fast and ship
-
----
-
-<div align="center">
-
-### Let's build something secure, useful and real.
-
-<a href="https://portfolio.melloukiotmane.workers.dev/">Portfolio</a> ·
-<a href="https://linkedin.com/in/mellouki-otman-93bb4b223">LinkedIn</a> ·
-<a href="mailto:melloukiotmane2@gmail.com">Email</a> ·
-<a href="https://github.com/Ot4man?tab=repositories">Repositories</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,45:238636,75:0B3D2E,100:0D1117&height=110&section=footer" width="100%" alt="" />
+`O4 / END OF TRANSMISSION`
 
 </div>
