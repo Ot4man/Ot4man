@@ -59,9 +59,9 @@ PRINCIPLE: Build it. Secure it. Test it. Explain it.
 </tr>
 <tr>
 <td valign="top">
-<img src="./assets/ekoome.png" alt="Ekoome — business workflow automation" width="100%" />
+<a href="https://github.com/Ot4man/Ecoom_Java"><img src="./assets/ekoome.png" alt="Ekoome — business workflow automation" width="100%" /></a>
 <p>Workflow platform focused on organizing and automating business processes using a Java backend.</p>
-<code>WORKFLOW ENGINEERING</code>
+<a href="https://github.com/Ot4man/Ecoom_Java">Explore source →</a>
 </td>
 <td valign="top">
 <img src="./assets/palace.png" alt="Palace Review — collaborative internship project" width="100%" />
@@ -85,23 +85,14 @@ PRINCIPLE: Build it. Secure it. Test it. Explain it.
 
 </details>
 
-## 03 / Inside my engineering stack
+## 03 / Engineering network
 
-```mermaid
-flowchart LR
-    UI[Angular / React] --> API[Spring Boot / REST]
-    API --> SEC[Spring Security / JWT / RBAC]
-    SEC --> DOMAIN[Domain logic / Services]
-    DOMAIN --> DATA[JPA / PostgreSQL]
-    DOMAIN -.-> QA[JUnit / Mockito]
-    DATA -.-> INFRA[Docker / AWS]
-    classDef core fill:#16182b,stroke:#75f5ed,color:#f4f2ff
-    classDef accent fill:#20182e,stroke:#a78bfa,color:#f4f2ff
-    class UI,API,SEC,DOMAIN,DATA core
-    class QA,INFRA accent
-```
+<img src="./assets/engineering.svg" width="100%" alt="Engineering network: Java and Spring Boot core connected to frontend, security, persistence, enterprise automation, AI and delivery." />
 
-*Representative architecture for my Java stack, not a diagram of one specific deployed application.*
+*Conceptual map of my engineering skills, not a single deployed application.*
+
+<details>
+<summary><b>Inspect the full technical inventory</b></summary>
 
 | Module | Technologies |
 | :--- | :--- |
@@ -114,52 +105,48 @@ flowchart LR
 | `ENTERPRISE` | ServiceNow · ITSM · CMDB/CSDM · Flow Designer · App Engine Studio |
 | `INTELLIGENCE` | Now Assist · Agentic AI · data analytics · exploring ML-assisted classification |
 
-## 04 / Credentials unlocked
-
-| Credential | Status |
-| :--- | :--- |
-| **ServiceNow Certified System Administrator (CSA)** | Certified |
-| Google Data Analytics Professional Certificate | Completed |
-| Now Assist · Agentic AI | Micro-certifications |
-| CMDB · CMDB Health · App Engine Studio | Micro-certifications |
-| ServiceNow CIS — Data Foundations | Learning |
-
-## 05 / Current missions
-
-```diff
-+ OPEN     Junior Java / Full-Stack / ServiceNow roles and PFE
-! BUILD    EventPro security and AWS deployment
-! DESIGN   SMARTITSM: AI-assisted service management
-! LEARN    ServiceNow CIS – Data Foundations / Spring Security
-! PRACTICE French communication for interviews and teamwork
-```
-
-## 06 / Activity signal
-
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ot4man&bg_color=080b17&color=c8c4e0&line=a78bfa&point=75f5ed&area=true&area_color=393264&hide_border=true&hide_title=true" alt="GitHub contribution activity for Ot4man" />
-</div>
-
-<details>
-<summary>More GitHub telemetry</summary>
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ot4man&show_icons=true&bg_color=080b17&title_color=75f5ed&icon_color=a78bfa&text_color=c8c4e0&border_color=35344d" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ot4man&layout=compact&bg_color=080b17&title_color=75f5ed&text_color=c8c4e0&border_color=35344d" alt="Repository language distribution" />
-</div>
-
 </details>
 
----
+## 04 / Achievement vault
+
+<img src="./assets/credentials.svg" width="100%" alt="ServiceNow CSA certified; Google Data Analytics completed; Now Assist, Agentic AI, CMDB, CMDB Health and App Engine Studio micro-certifications; CIS Data Foundations in learning." />
+
+## 05 / Mission control
+
+<img src="./assets/missions.svg" width="100%" alt="Current missions: EventPro security and AWS deployment, SMARTITSM design, ServiceNow learning, job and PFE search, French practice." />
+
+## 06 / Contribution universe
+
+<img src="./assets/galaxy.svg" width="100%" alt="GitHub contribution galaxy generated from the contribution calendar." />
+
+<img src="./assets/city.svg" width="100%" alt="Isometric city generated from daily GitHub contribution counts." />
+
+*Updated by GitHub Actions after the first successful sync. Colored galaxy stars correspond to calendar contributions; city buildings correspond to active days.*
+
+[Inspect my GitHub activity](https://github.com/Ot4man?tab=overview) · [Explore repositories](https://github.com/Ot4man?tab=repositories)
+
+## 07 / Remote access
 
 <div align="center">
 
-### GOOD SOFTWARE STARTS WITH A GOOD QUESTION.
+```text
+O4 OS / REMOTE ACCESS
+> whoami
+> projects
+> stack
+> hire
+```
 
-I'm open to opportunities in Morocco, remote, hybrid or on-site.
+[**ENTER THE INTERACTIVE TERMINAL →**](https://ot4man.github.io/Ot4man/)
+
+</div>
+
+## 08 / End of transmission
+
+<div align="center">
+
+<img src="./assets/transmission.svg" width="100%" alt="Good software starts with a good question. Open to opportunities in Morocco, remote, hybrid or on-site." />
 
 [Let's talk →](mailto:melloukiotmane2@gmail.com) &nbsp; · &nbsp; [See my work →](https://portfolio.melloukiotmane.workers.dev/) &nbsp; · &nbsp; [Connect →](https://linkedin.com/in/mellouki-otman-93bb4b223)
-
-`O4 / END OF TRANSMISSION`
 
 </div>
