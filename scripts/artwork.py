@@ -1,75 +1,45 @@
-"""Raster artwork generator. Requires Pillow only; not used by telemetry workflow."""
-from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
-import math, os
-from design import AS, BG, INK, SKY, LIME, LAV, PEACH, PINK, PAPER, LINK, MUT, GREEN
-FONT_DIR=Path(os.getenv('O4_FONT_DIR','/usr/share/fonts/opentype/inter'))
-def font(size,weight='Regular'):
- try: return ImageFont.truetype(str(FONT_DIR/f'Inter-{weight}.otf'),size)
- except OSError: return ImageFont.truetype('DejaVuSans-Bold.ttf' if weight!='Regular' else 'DejaVuSans.ttf',size)
-def mono(size): return ImageFont.truetype('DejaVuSansMono.ttf',size)
-def text(d,xy,s,size,fill=INK,weight='Regular',m=False,anchor=None): d.text(xy,s,fill=fill,font=mono(size) if m else font(size,weight),anchor=anchor)
-def panel(d,xy,fill=PAPER,shadow=4):
- x,y,x2,y2=xy;d.rectangle((x+shadow,y+shadow,x2+shadow,y2+shadow),fill=INK);d.rectangle(xy,fill=fill,outline=INK,width=2)
-def poly(d,pts,fill,outline=INK,width=2):d.polygon(pts,fill=fill);d.line(pts+[pts[0]],fill=outline,width=width,joint='curve')
+"""Recreate the animated header and project illustrations with Pillow."""
+from PIL import Image,ImageDraw,ImageFont
+import math
+from design import AS,BG,PAPER,INK,MUT,C,V,SKY,PEACH,PINK,BORDER
+
+def font(n,bold=False,mono=False): return ImageFont.truetype('DejaVuSansMono.ttf' if mono else ('DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf'),n)
+def t(d,x,y,s,n=20,c=INK,b=False,m=False):d.text((x,y),s,font=font(n,b,m),fill=c)
 def hero():
  frames=[]
  for i in range(40):
-  im=Image.new('RGB',(1080,430),BG);d=ImageDraw.Draw(im);d.rectangle((1,1,1078,428),outline=INK,width=2)
-  text(d,(28,23),'O4 / DIGITAL ENGINEERING STUDIO',16,m=True);text(d,(1052,23),'VOL. 04 / MOROCCO',15,m=True,anchor='ra');d.line((28,55,1052,55),fill=INK,width=2)
-  text(d,(28,82),"HELLO, WORLD. I'M",19,LINK,m=True)
-  text(d,(24,111),'OTMAN',84,INK,'Black');text(d,(24,190),'MELLOUKI.',84,INK,'Black')
-  panel(d,(29,298,592,337),LIME,4);text(d,(42,305),'BUILD. SECURE. AUTOMATE.',22,INK,m=True)
-  text(d,(30,359),'Software engineering × automation × intelligence',21,INK)
-  text(d,(30,397),'01 / ENGINEER     02 / AUTOMATE     03 / INTELLIGENCE',13,MUT,m=True)
-  # Rotating isometric cube with a fixed editorial grid and a moving orbital dot.
-  cx,cy=838,218; a=0.62+2*math.pi*i/40
-  panel(d,(679,79,1049,388),PAPER,5)
-  for x in range(699,1049,25):d.line((x,100,x,365),fill='#e9e6e1')
-  for y in range(100,366,25):d.line((699,y,1028,y),fill='#e9e6e1')
-  text(d,(696,92),'FIG. 01 / SYSTEM CORE',12,LINK,m=True)
-  verts=[]
-  for x,y,z in [(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]:
-   X=x*math.cos(a)-y*math.sin(a);Y=x*math.sin(a)+y*math.cos(a)
-   verts.append((cx+X*70,cy+Y*35-z*62,Y))
-  faces=[([0,1,2,3],PEACH),([4,5,6,7],LIME),([0,1,5,4],SKY),([1,2,6,5],LAV),([2,3,7,6],SKY),([3,0,4,7],LAV)]
-  # Orthographic camera is above cube, looking from positive Y; bottom is hidden.
-  faces=[f for f in faces if f[0]!=[0,1,2,3]]
-  for indices,color in sorted(faces,key=lambda f:sum(verts[j][2] for j in f[0])/4 + (0.8 if f[0]==[4,5,6,7] else 0)):
-   poly(d,[(round(verts[j][0]),round(verts[j][1])) for j in indices],color)
-  # Top face last, to preserve the outline in all rotations.
-  poly(d,[(round(verts[j][0]),round(verts[j][1])) for j in [4,5,6,7]],LIME)
-  d.ellipse((cx+math.cos(a)*143-7,cy+math.sin(a)*83-7,cx+math.cos(a)*143+7,cy+math.sin(a)*83+7),fill=LINK,outline=INK,width=1)
-  text(d,(696,365),'O4 / GEOMETRY IN MOTION',12,INK,m=True)
+  im=Image.new('RGB',(1080,300),BG);d=ImageDraw.Draw(im); t(d,28,20,'otman.',23,C,True);t(d,28,76,'Otman Mellouki',56,INK,True);t(d,31,149,'I build software that makes things work better.',25,INK);t(d,32,192,'Java / Spring Boot · ServiceNow · Applied AI',18,MUT);d.line((30,267,1050,267),fill=BORDER,width=1)
+  cx,cy=883,141
+  for k in range(12):
+   a=k*math.pi/12+i*math.pi/40;pts=[]
+   for j in range(129):
+    p=j*math.tau/128;x=33*math.cos(p);y=97*math.sin(p);pts.append((cx+x*math.cos(a)-y*math.sin(a),cy+x*math.sin(a)+y*math.cos(a)))
+   d.line(pts,fill=C if k%3==0 else '#536551',width=1)
   frames.append(im)
- frames[0].save(AS/'identity.gif',save_all=True,append_images=frames[1:],duration=85,loop=0,disposal=2,optimize=True)
-
-def project(name,title,category,tech,col,index,kind):
- im=Image.new('RGB',(530,212),BG);d=ImageDraw.Draw(im)
- panel(d,(2,2,522,204),PAPER,5);d.rectangle((3,3,521,34),fill=col);d.line((3,34,521,34),fill=INK,width=2)
- text(d,(13,10),f'{index:02} / {category.upper()}',13,INK,m=True);text(d,(510,10),'O4',13,INK,m=True,anchor='ra')
- text(d,(14,54),title,34 if len(title)<14 else 28,INK,'Black');text(d,(15,105),tech[0],16,INK,'Medium');text(d,(15,129),tech[1],15,MUT)
- d.line((15,159,515,159),fill=INK,width=1);text(d,(15,173),'PROJECT / '+name.upper(),13,LINK,m=True);text(d,(510,173),'↗',19,INK,'Bold',anchor='ra')
- # Individual geometry in matching color: six distinct technical metaphors.
- x,y=425,98
- if kind=='shield':
-  poly(d,[(x-41,y-37),(x+41,y-37),(x+36,y+11),(x,y+49),(x-36,y+11)],col);d.line([(x-19,y),(x-5,y+16),(x+23,y-15)],fill=INK,width=5,joint='curve')
- elif kind=='ai':
-  for k in range(6):
-   a=k*math.pi/3; q=(x+int(42*math.cos(a)),y+int(42*math.sin(a)));d.line((x,y,*q),fill=INK,width=2);d.ellipse((q[0]-10,q[1]-10,q[0]+10,q[1]+10),fill=col,outline=INK,width=2)
-  d.ellipse((x-20,y-20,x+20,y+20),fill=LIME,outline=INK,width=2);text(d,(x,y),'AI',17,INK,'Bold',anchor='mm')
- elif kind=='enterprise':
-  for k in range(3):
-   yy=y+25-k*30;poly(d,[(x-43,yy),(x,yy-21),(x+43,yy),(x,yy+21)],col if k!=1 else SKY)
- elif kind=='route':
-  pts=[(x-52,y+33),(x-22,y+33),(x-22,y-15),(x+20,y-15),(x+20,y+19),(x+49,y+19),(x+49,y-39)];d.line(pts,fill=INK,width=4,joint='curve')
-  for p in [pts[0],pts[2],pts[-1]]:d.ellipse((p[0]-9,p[1]-9,p[0]+9,p[1]+9),fill=col,outline=INK,width=2)
- elif kind=='workflow':
-  for dx,dy,c in [(-32,-28,col),(32,-28,SKY),(0,31,LAV)]:
-   d.line((x+dx,y+dy,x,y+5),fill=INK,width=2);panel(d,(x+dx-17,y+dy-13,x+dx+17,y+dy+13),c,2)
- elif kind=='review':
-  panel(d,(x-49,y-39,x+44,y+37),col,4);d.rectangle((x-48,y-38,x+43,y-20),fill=INK);text(d,(x-39,y-35),'•••',13,PAPER);d.line((x-34,y-5,x+29,y-5),fill=INK,width=2);d.line((x-34,y+8,x+17,y+8),fill=INK,width=2);d.line((x-34,y+21,x+24,y+21),fill=INK,width=2)
- im.save(AS/f'{name}.png')
+ frames[0].save(AS/'identity.gif',save_all=True,append_images=frames[1:],duration=100,loop=0,optimize=True)
+def project(file,name,category,tech,c,k):
+ im=Image.new('RGB',(640,310),PAPER);d=ImageDraw.Draw(im);d.rounded_rectangle((1,1,638,308),radius=6,outline=BORDER,width=1)
+ t(d,23,19,category,15,c);t(d,23,55,name,32,INK,True);t(d,24,103,tech[0],16,MUT);t(d,24,128,tech[1],16,MUT)
+ cx,cy=454,174
+ if k==0:
+  for j in range(5):d.rectangle((cx-100+j*14,cy-65+j*12,cx+82+j*5,cy+62-j*9),outline=c,width=2)
+ elif k==1:
+  for r in [25,52,79]:d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=c,width=1)
+  for j in range(8):
+   a=j*math.tau/8;x=cx+79*math.cos(a);y=cy+79*math.sin(a);d.line((cx,cy,x,y),fill=c,width=1);d.ellipse((x-4,y-4,x+4,y+4),fill=c)
+ elif k==2:
+  for j in range(3):
+   y=cy-60+j*40;pts=[(cx,y-25),(cx+85,y+15),(cx,y+55),(cx-85,y+15),(cx,y-25)];d.line(pts,fill=c,width=2)
+ elif k==3:
+  pts=[(cx-120,cy+35),(cx-60,cy-38),(cx+10,cy+35),(cx+95,cy-56)];d.line(pts,fill=c,width=2)
+  for x,y in pts:d.ellipse((x-7,y-7,x+7,y+7),fill=PAPER,outline=c,width=2)
+ elif k==4:
+  for pts in [[(cx-120,cy),(cx-65,cy),(cx-65,cy-50),(cx+35,cy-50),(cx+35,cy),(cx+110,cy)],[(cx-65,cy),(cx-65,cy+50),(cx+35,cy+50),(cx+35,cy)]]:d.line(pts,fill=c,width=2)
+  for x,y in [(cx-120,cy),(cx-15,cy-50),(cx-15,cy+50),(cx+110,cy)]:d.rectangle((x-10,y-10,x+10,y+10),fill=PAPER,outline=c,width=2)
+ else:
+  for j in range(3):
+   x=cx-91+j*31;y=cy-60+j*19;d.rounded_rectangle((x,y,x+118,y+80),radius=5,outline=c,width=2);d.line((x+12,y+24,x+106,y+24),fill=c,width=1)
+ d.line((24,263,616,263),fill=BORDER,width=1);t(d,24,277,'Selected work',13,MUT);t(d,580,274,f'0{k+1}',16,c,m=True);im.save(AS/(file+'.png'))
 if __name__=='__main__':
  hero()
- for args in [('eventpro','EventPro','Backend engineering',('Java · Spring Boot','JWT · RBAC · PostgreSQL'),SKY,1,'shield'),('smartitsm','SMARTITSM','Artificial intelligence',('Java · Spring Boot · AI','ITSM · SLA · ML / Design'),LAV,2,'ai'),('atlas','Atlas Group','Enterprise automation',('ServiceNow · ITSM','CMDB · CSDM'),LIME,3,'enterprise'),('covoiturage','Covoiturage','Business applications',('Java · Spring Boot','JPA · PostgreSQL'),PEACH,4,'route'),('ekoome','Ekoome','Workflow automation',('Java · Spring Boot','Business processes'),PINK,5,'workflow'),('palace','Palace Review','Team experience',('Laravel · React','Agile · Jira'),SKY,6,'review')]:project(*args)
+ for args in [('eventpro','EventPro','Backend engineering',('Java · Spring Boot','JWT · PostgreSQL'),C,0),('smartitsm','SMARTITSM','AI & service management',('Java · Spring Boot','AI · Python'),V,1),('atlas','Atlas Group','Enterprise automation',('ServiceNow · ITSM','CMDB · CSDM'),SKY,2),('covoiturage','Covoiturage','Business applications',('Java · Spring Boot','JPA · PostgreSQL'),PEACH,3),('ekoome','Ekoome','Business workflows',('Java · Spring Boot','Workflow automation'),C,4),('palace','Palace Review','Team experience',('Laravel · React','Agile · Jira'),PINK,5)]:project(*args)

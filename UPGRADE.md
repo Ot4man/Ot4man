@@ -1,15 +1,13 @@
-# O4 Studio V4 — Theme upgrade
+# Editorial theme upgrade
 
-1. Extract this ZIP into the root of your existing `Ot4man/Ot4man` repository, replacing matching files. Merge folders; do not delete existing files.
-2. `README.md` is byte-for-byte identical to the published V3.1 README. You can leave it untouched. All 20 referenced assets are included.
-3. Commit `assets/`, `scripts/`, and `docs/` (plus this guide if desired). The existing `.github/workflows/telemetry.yml` is intentionally not included or modified.
-4. Run **Actions → O4 telemetry → Run workflow** to refresh the contribution visuals. The included galaxy and city are a snapshot of the live calendar already published through 2026-12-17 (577 contributions, 124 active days). The Python generators keep the new color scheme on future refreshes.
-5. If GitHub Pages is already enabled, your terminal redeploys after the push. If not, Settings → Pages → Deploy from a branch → main → /docs.
+Extract into the existing Ot4man/Ot4man repository, replacing matching files. Keep your `.github/workflows/telemetry.yml` and unrelated files. This package changes the README headings and introduction, artwork, and terminal styling. All links, project descriptions, technical inventory, certification claims and terminal JavaScript commands are preserved.
 
 ```bash
-git add assets scripts docs
-git commit -m "style: launch O4 Studio V4"
+git add README.md assets scripts docs
+git commit -m "style: simplify developer profile"
 git push origin main
 ```
 
-`python scripts/design.py` regenerates the SVG panels. `python scripts/artwork.py` regenerates the hero GIF and six project PNGs (requires Pillow, optional local Inter fonts, with a system-font fallback). The existing telemetry workflow requires no new dependencies. The terminal commands and logic are unchanged. GitHub's native Markdown, profile background and sidebar cannot be recolored by a README.
+The two contribution graphics contain the last verified public calendar snapshot (577 contributions, 124 active days, through 2026-12-17). Your existing workflow refreshes them with the same palette. No extra tokens or packages are required for the workflow. GitHub Pages must be enabled separately if not already enabled. GitHub native UI styles remain controlled by the viewer. This theme is optimized for dark mode, not light mode.
+
+To regenerate the static panels: `python scripts/design.py`. To regenerate raster artwork: install Pillow and run `python scripts/artwork.py`. To refresh activity locally, use `python scripts/telemetry.py` with a suitable `GITHUB_TOKEN` in your environment. Never commit credentials.
